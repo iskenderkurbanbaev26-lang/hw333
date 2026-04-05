@@ -1,0 +1,25 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2{
+    font-size: 24px;
+    font-weight: 600;
+}
+.navigate{
+    display: flex;
+    gap: 40px;
+}
+
+
+.navigate li{
+    color:white;
+    transition: .3s all;
+    cursor: pointer;
+}
+
+.navigate li:hover{
+    color: #118DA8;
+}
